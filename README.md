@@ -1,3 +1,5 @@
+<img width="1280" height="440" alt="backend-profile" src="https://github.com/user-attachments/assets/4261710c-1b95-4dd1-905b-96f57167a3d5" />
+
 # Salaheddine Mjydila
 
 **Backend-focused developer · Computer Science student at the University of Salerno**
