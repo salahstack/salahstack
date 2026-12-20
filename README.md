@@ -1,16 +1,15 @@
-## Hi there 👋
+# Salaheddine Mjydila
 
-<!--
-**salahstack/salahstack** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Backend-focused developer · Computer Science student at the University of Salerno**
 
-Here are some ideas to get you started:
+I build REST APIs with PHP, Laravel and SQL. I also work with React and TypeScript when a project needs a frontend. I'm currently learning Java and Spring Boot.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Selected projects
+
+| Project | What to look at |
+| --- | --- |
+| [E-Commerce API](https://github.com/salahstack/E-COMMERCE-API) | Laravel API for a product catalog: search, price filtering, categories and inventory management. |
+| [Bar Roma](https://github.com/salahstack/bar-roma) | Website built with React, TypeScript and Tailwind CSS. |
+| [Dentora](https://github.com/salahstack/dentora) | Dental supplies storefront built with React and TypeScript. |
+
+[Portfolio](https://salaheddinemjydila.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/salaheddine-mjydila/)
